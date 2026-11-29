@@ -203,22 +203,24 @@ Each proof that the key numbers are right, with the command to run it:
 ## Team
 
 Roles described by visible contributions (merged pull requests, reviews). Every member has commits and pull requests
-under their own GitHub account (`git shortlog -sne main`; `gh pr list --state merged`). All 42 merged pull requests
-were reviewed and approved by another member before merging (47 approving reviews on these 42 pull requests, as of
-27/11/2026). Before 18/11/2026, while the repository owner built the first version alone, 47 commits were pushed
+under their own GitHub account (`git shortlog -sne main`; `gh pr list --state merged`). Each of the 51 merged pull
+requests has an approving review by another member: 66 approvals, counted on 29/11/2026 with
+`gh api repos/Erosfragliola/passation/pulls/<n>/reviews`. 34 pull requests were approved before merging; 17, all opened
+and merged by the repository owner, were merged first and approved afterwards: #2, #3, #4, #6, #9, #11, #34, #36 and
+#38 (approved by Victoire Jacob 3 hours to 5 days later), and #45 to #52 (approved on 28/11/2026 by Victoire Jacob and
+Mohamed Reda Aboualam). Before 18/11/2026, while the repository owner built the first version alone, 47 commits were pushed
 directly to `main`; since then every change has gone through a pull request, and `main` is protected (pull request and
-approval required, force-push blocked). No force-push was ever made (GitHub activity log). Of the final pull requests,
-#44 was approved by another member; #45 to #51 were merged by the owner without an approving review, #48 to #51 with
-the administrator's bypass after `main` was protected on 28/11/2026 (Mohamed Reda Aboualam reviewed #45 and #46 in
-comments, and #47 applies his remarks).
+approval required, force-push blocked). No force-push was ever made (GitHub activity log). #48 to #52 were
+merged with the administrator's bypass after `main` was protected on 28/11/2026; #47 applies the three remarks of
+Mohamed Reda Aboualam's review of #46.
 
-| Member | GitHub | Contributions (merged PRs) | Reviews (merged PRs) |
+| Member | GitHub | Contributions (merged PRs) | Approvals given (merged PRs, 29/11/2026) |
 |---|---|---|---|
-| Eros Fragliola | [@Erosfragliola](https://github.com/Erosfragliola) | Repository owner and deployment; home page (#2, #4, #9, #11); single font on the site (#34); flow consistency fixes (#36); memorandum finishing after testing the site (#38, #41); 36-month financial model file (commit 8fd50bb, in #42); final cleanup, legal pages and presentation (#45, #46, #47) | 23 |
+| Eros Fragliola | [@Erosfragliola](https://github.com/Erosfragliola) | Repository owner and deployment; home page (#2, #4, #9, #11); single font on the site (#34); flow consistency fixes (#36); memorandum finishing after testing the site (#38, #41); 36-month financial model file (commit 8fd50bb, in #42); final cleanup, legal pages and presentation (#45, #46, #47) | 24 |
 | Maxime Parrinello | [@maximeparrinello-creator](https://github.com/maximeparrinello-creator) | Guided flow with one value and one list of steps (#15); dead code clean-up (#17, #26); bilingual site, English by default (#27); business model section and 3-year projections of the business plan (#42) | 1 |
-| Victoire Jacob | [@Victoirejacob](https://github.com/Victoirejacob) | Audit fixes and EDHEC preparation (#1); anonymous teaser (#12); owner's space design (#13, #20); repairs of main after merges (#16, #24); datapack layout (#25); security headers and legal pages (#28); guided analysis flow (#29, #30); bilingual site follow-up (#31) | 20 |
+| Victoire Jacob | [@Victoirejacob](https://github.com/Victoirejacob) | Audit fixes and EDHEC preparation (#1); anonymous teaser (#12); owner's space design (#13, #20); repairs of main after merges (#16, #24); datapack layout (#25); security headers and legal pages (#28); guided analysis flow (#29, #30); bilingual site follow-up (#31) | 29 |
 | Ethan Barris | [@eltigre13om](https://github.com/eltigre13om) | Memorandum (#5, #35, #37); home page illustrated steps (#7); file page and its 5-step flow (#8, #10); code names and audit fixes (#14); repairs of main (#19, #23); upload of supporting documents (#21); single font in the deliverables (#33); lighter owner's path (#43); final submission documents: README, number checks, business plan, AI-USAGE.md (#44) | 3 |
-| Mohamed Reda Aboualam | [@raboualam22](https://github.com/raboualam22) | Flow v2: secure account, valuation first, guided photos, English translation (#39); sign-in by code only (#40); written reviews of #45 and #46, applied in #47 | 0 |
+| Mohamed Reda Aboualam | [@raboualam22](https://github.com/raboualam22) | Flow v2: secure account, valuation first, guided photos, English translation (#39); sign-in by code only (#40); written reviews of #44 to #52 (his remarks on #46 applied in #47) | 9 |
 
 ## Deliverables (where to find them)
 
