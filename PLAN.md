@@ -788,3 +788,9 @@ model to be defined later by the user (business plan in progress).
   #51 were merged with the administrator's bypass, without an approving review; README and AI-USAGE.md now list #45
   to #51. GitHub settings of the same day: secret scanning with push protection, Dependabot alerts, English
   description and topics of the repository.
+- **29/11/2026, branch `revues-exactes`**: the README, AI-USAGE.md and the business plan said that every pull request
+  was approved « before merging ». Recounted with `gh api …/pulls/<n>/reviews`, comparing each approval date with the
+  merge date: the 51 merged pull requests all have an approving review by another member (66 approvals, 27 with a
+  written comment), but 17 of them, all opened by the repository owner (#2, #3, #4, #6, #9, #11, #34, #36, #38 and #45
+  to #52), were merged first and approved afterwards. The three documents now say so; the Team table gives the
+  approvals of 29/11/2026 (Mohamed Reda Aboualam: 9, where it said 0).

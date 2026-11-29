@@ -205,23 +205,24 @@ Chaque preuve que les chiffres clés sont justes, avec la commande pour la lance
 ## Équipe
 
 Rôles décrits par les contributions visibles (pull requests fusionnées, revues). Chaque membre a des commits et des
-pull requests sous son propre compte GitHub (`git shortlog -sne main` ; `gh pr list --state merged`). Les 42 pull
-requests fusionnées ont toutes été relues et approuvées par un autre membre avant la fusion (47 revues d'approbation
-sur ces 42 pull requests, au 27/11/2026). Avant le 18/11/2026, pendant que le propriétaire du dépôt construisait seul
+pull requests sous son propre compte GitHub (`git shortlog -sne main` ; `gh pr list --state merged`). Chacune des 51
+pull requests fusionnées a une revue d'approbation d'un autre membre : 66 approbations, comptées le 29/11/2026 avec
+`gh api repos/Erosfragliola/passation/pulls/<n>/reviews`. 34 pull requests ont été approuvées avant la fusion ; 17,
+toutes ouvertes et fusionnées par le propriétaire du dépôt, ont été fusionnées d'abord et approuvées ensuite : #2, #3,
+#4, #6, #9, #11, #34, #36 et #38 (approuvées par Victoire Jacob 3 heures à 5 jours plus tard), et #45 à #52 (approuvées
+le 28/11/2026 par Victoire Jacob et Mohamed Reda Aboualam). Avant le 18/11/2026, pendant que le propriétaire du dépôt construisait seul
 la première version, 47 commits ont été poussés directement sur `main` ; depuis, chaque changement passe par une pull
 request, et `main` est protégée (pull request et approbation obligatoires, force-push bloqué). Aucun force-push n'a
-jamais été fait (journal d'activité GitHub). Parmi les dernières pull requests, #44 a été approuvée par un autre
-membre ; #45 à #51 ont été fusionnées par le propriétaire sans revue d'approbation, #48 à #51 en passant outre la
-protection de `main` activée le 28/11/2026 (Mohamed Reda Aboualam a relu #45 et #46 en commentaires, et #47 applique
-ses remarques).
+jamais été fait (journal d'activité GitHub). #48 à #52 ont été fusionnées en passant outre la protection de `main`
+activée le 28/11/2026 ; #47 applique les trois remarques de la revue de #46 par Mohamed Reda Aboualam.
 
-| Membre | GitHub | Contributions (PR fusionnées) | Revues (PR fusionnées) |
+| Membre | GitHub | Contributions (PR fusionnées) | Approbations données (PR fusionnées, 29/11/2026) |
 |---|---|---|---|
-| Eros Fragliola | [@Erosfragliola](https://github.com/Erosfragliola) | Propriétaire du dépôt et mise en ligne ; page d'accueil (#2, #4, #9, #11) ; une seule police sur le site (#34) ; corrections de cohérence du parcours (#36) ; finitions du mémorandum après avoir testé le site (#38, #41) ; fichier du modèle financier sur 36 mois (commit 8fd50bb, dans #42) ; nettoyage final, pages légales et présentation (#45, #46, #47) | 23 |
+| Eros Fragliola | [@Erosfragliola](https://github.com/Erosfragliola) | Propriétaire du dépôt et mise en ligne ; page d'accueil (#2, #4, #9, #11) ; une seule police sur le site (#34) ; corrections de cohérence du parcours (#36) ; finitions du mémorandum après avoir testé le site (#38, #41) ; fichier du modèle financier sur 36 mois (commit 8fd50bb, dans #42) ; nettoyage final, pages légales et présentation (#45, #46, #47) | 24 |
 | Maxime Parrinello | [@maximeparrinello-creator](https://github.com/maximeparrinello-creator) | Parcours avec une seule valeur et une seule liste d'étapes (#15) ; nettoyage du code mort (#17, #26) ; site bilingue, anglais par défaut (#27) ; partie modèle économique et prévisions à 3 ans du business plan (#42) | 1 |
-| Victoire Jacob | [@Victoirejacob](https://github.com/Victoirejacob) | Correctifs d'audit et préparation du rendu EDHEC (#1) ; teaser anonyme (#12) ; direction artistique de l'espace (#13, #20) ; réparations de main après des fusions (#16, #24) ; mise en page du datapack (#25) ; en-têtes de sécurité et pages légales (#28) ; parcours d'analyse guidé (#29, #30) ; suite du site bilingue (#31) | 20 |
+| Victoire Jacob | [@Victoirejacob](https://github.com/Victoirejacob) | Correctifs d'audit et préparation du rendu EDHEC (#1) ; teaser anonyme (#12) ; direction artistique de l'espace (#13, #20) ; réparations de main après des fusions (#16, #24) ; mise en page du datapack (#25) ; en-têtes de sécurité et pages légales (#28) ; parcours d'analyse guidé (#29, #30) ; suite du site bilingue (#31) | 29 |
 | Ethan Barris | [@eltigre13om](https://github.com/eltigre13om) | Mémorandum (#5, #35, #37) ; étapes illustrées de l'accueil (#7) ; page du dossier et parcours en 5 étapes (#8, #10) ; noms de code et correctifs d'audit (#14) ; réparations de main (#19, #23) ; dépôt des pièces (#21) ; une seule police dans les livrables (#33) ; parcours allégé (#43) ; documents de la remise finale : README, contrôle des chiffres, business plan, AI-USAGE.md (#44) | 3 |
-| Mohamed Reda Aboualam | [@raboualam22](https://github.com/raboualam22) | Parcours v2 : compte sécurisé, valorisation d'abord, photos guidées, traduction anglaise (#39) ; connexion par code seul (#40) ; revues écrites de #45 et #46, appliquées dans #47 | 0 |
+| Mohamed Reda Aboualam | [@raboualam22](https://github.com/raboualam22) | Parcours v2 : compte sécurisé, valorisation d'abord, photos guidées, traduction anglaise (#39) ; connexion par code seul (#40) ; revues écrites de #44 à #52 (ses remarques sur #46 appliquées dans #47) | 9 |
 
 ## Livrables (où les trouver)
 
