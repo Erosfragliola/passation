@@ -794,3 +794,7 @@ model to be defined later by the user (business plan in progress).
   written comment), but 17 of them, all opened by the repository owner (#2, #3, #4, #6, #9, #11, #34, #36, #38 and #45
   to #52), were merged first and approved afterwards. The three documents now say so; the Team table gives the
   approvals of 29/11/2026 (Mohamed Reda Aboualam: 9, where it said 0).
+- **30/11/2026, branch `chiffres-finaux`**: the counts of pull requests and approvals in the README, AI-USAGE.md, the
+  business plan and slide 6 of the presentation are set to their value once this last pull request is merged with one
+  approval: 54 merged pull requests, 92 approvals, 37 approved before merging and 17 afterwards (#2, #3, #4, #6, #9,
+  #11, #34, #36, #38, #45 to #52). The Team table gives the approvals of each member before this pull request.
